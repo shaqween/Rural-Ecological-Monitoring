@@ -1,4 +1,3 @@
-# src/pipeline.py
 from src.data_loader import load_data, validate_schema
 from src.preprocessing import clean_data, build_preprocessor
 from src.split import split_data

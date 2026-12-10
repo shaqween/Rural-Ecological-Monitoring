@@ -1,4 +1,3 @@
-# src/split.py
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from src.config import TARGET_COL, TEST_SIZE, RANDOM_STATE

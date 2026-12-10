@@ -1,4 +1,3 @@
-# src/model.py
 from sklearn.tree import DecisionTreeClassifier
 from src.config import RANDOM_STATE
 
