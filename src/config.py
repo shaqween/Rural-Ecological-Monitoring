@@ -1,7 +1,7 @@
 from pathlib import Path
 
 RANDOM_STATE = 42
-DATA_PATH = Path("data/BIED_Smart_Agriculture_Dataset.csv")
+DATA_PATH = Path("BIED_Smart_Agriculture_Dataset.csv")
 
 TARGET_COL = "crop_health"
 NUMERIC_COLS = ["soil_moisture", "temperature"]
