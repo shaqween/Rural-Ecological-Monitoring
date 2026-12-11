@@ -1,4 +1,10 @@
-# tests/test_validation.py
+"""
+Проверка состава столбцов и значений.
+
+Подготовлены некорректные данные: удалён обязательный столбец
+и указано недопустимое значение (текст в числовом столбце,
+неизвестная метка класса).
+"""
 import pytest
 from src.data_loader import validate_schema
 
@@ -9,6 +15,7 @@ def test_missing_column(sample_df):
 
 def test_text_in_numeric_column(sample_df):
     bad = sample_df.copy()
+    bad["soil_moisture"] = bad["soil_moisture"].astype(object)
     bad.loc[0, "soil_moisture"] = "abc"
     with pytest.raises(ValueError, match="soil_moisture"):
         validate_schema(bad)
